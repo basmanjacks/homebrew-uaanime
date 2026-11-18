@@ -10,32 +10,32 @@ cask "uaanime" do
     end
   end
 
-  version "0.7.1"
+  version "0.7.2"
 
   on_macos do
     on_arm do
-      sha256 "d0602baf50d33bc731a3df41bf41d113ef6bd171d608e048784ff58e42a7ce86"
-      url "https://github.com/Basmanjacks/uaanime/releases/download/v#{version}/uaanime_darwin_arm64.tar.gz"
+      sha256 "842b2adffd6f61236d0a0b3a2fa53f21a0eef09d923d0d9bfc0c91bb3ee727a8"
+      url "https://github.com/basmanjacks/uaanime/releases/download/v#{version}/uaanime_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "500b642d8fafff72d08065c52a3da16ea39e33c7b8ce0aac95a1d8c416787af1"
-      url "https://github.com/Basmanjacks/uaanime/releases/download/v#{version}/uaanime_darwin_amd64.tar.gz"
+      sha256 "e4730efa03b118d29b048b1fd9a204d63959c801d803784470cca0f6363f1484"
+      url "https://github.com/basmanjacks/uaanime/releases/download/v#{version}/uaanime_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "d2808c26bbf4a5f07ee734bce7ea880cae4287edafd708431857da23fea3bd8b"
-      url "https://github.com/Basmanjacks/uaanime/releases/download/v#{version}/uaanime_linux_arm64.tar.gz"
+      sha256 "09adaf2a8eedb54b644453f50ce67eec9b9a13245818d4615c8bf6f4700a73bd"
+      url "https://github.com/basmanjacks/uaanime/releases/download/v#{version}/uaanime_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "610701f83f8ed729b15c59586e0fcb254bb308a80038f75edcb1844850affee8"
-      url "https://github.com/Basmanjacks/uaanime/releases/download/v#{version}/uaanime_linux_amd64.tar.gz"
+      sha256 "28364ea448e6f6bbd6debf4a153386d5b1e47c38d9ca59aaa59cdd6aa7ebe9c7"
+      url "https://github.com/basmanjacks/uaanime/releases/download/v#{version}/uaanime_linux_amd64.tar.gz"
     end
   end
 
   name "uaanime"
   desc "Дивись аніме українською з термінала"
-  homepage "https://github.com/Basmanjacks/uaanime"
+  homepage "https://github.com/basmanjacks/uaanime"
 
   livecheck do
     skip "Auto-generated on release."
