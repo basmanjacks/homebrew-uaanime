@@ -10,25 +10,25 @@ cask "uaanime" do
     end
   end
 
-  version "0.7.5"
+  version "0.7.6"
 
   on_macos do
     on_arm do
-      sha256 "0413b2e2ca56fb0fd62caac57c582307c93978026602604cb34209f67bfb366d"
+      sha256 "754ab76f855118258a0a4f0b6226c87eb6c38af9b3200879ed957e4f9cedc68d"
       url "https://github.com/basmanjacks/uaanime/releases/download/v#{version}/uaanime_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "720c723b52da7962f2c7d78c1fcddf77ff6955f2710edb5917d7ac13777155d9"
+      sha256 "1bd4b0b2b4b566aaa7c5aafd46a3b47f9049ef9dbc8f35d87ab08a94f5b56ef6"
       url "https://github.com/basmanjacks/uaanime/releases/download/v#{version}/uaanime_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "29c863d128df195fa899664d851b2b649d0d7993f0bbbb82cb0c5cd6deec64c3"
+      sha256 "d22efdd202e4b06146bd2a40301d9da834b10b2d3bd655002d2e3d1dfa6274ff"
       url "https://github.com/basmanjacks/uaanime/releases/download/v#{version}/uaanime_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "4bf25e173c6307ff5a03f49c61bf1909f2a571288f9262052f0cee074914749c"
+      sha256 "e32dcdc9469470958411258bc5ddae32b48ed1c04ff13e0c6c11e4d1da2b2a6b"
       url "https://github.com/basmanjacks/uaanime/releases/download/v#{version}/uaanime_linux_amd64.tar.gz"
     end
   end
