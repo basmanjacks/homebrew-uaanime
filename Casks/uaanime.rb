@@ -10,25 +10,25 @@ cask "uaanime" do
     end
   end
 
-  version "0.7.8"
+  version "0.8.0"
 
   on_macos do
     on_arm do
-      sha256 "085ec2556c7434647db8e005fac34a07770532152eccf58a4593051c8716e1b3"
+      sha256 "f625313da9a53cacd321ce8c9a587542291c6dc2d58d43684f090df64912c0ba"
       url "https://github.com/basmanjacks/uaanime/releases/download/v#{version}/uaanime_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "0edf29c7db0ca4a4181e486c04b424973bc0a40fe8f62d0a5a961b29ca0d382a"
+      sha256 "eda010ee2ad2afcf6883d0824c58fb1dd3e465520457c757a848134de093906b"
       url "https://github.com/basmanjacks/uaanime/releases/download/v#{version}/uaanime_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "6a8dfd54f9856e6875905b0fc2ba642ade7c3122d8ad1d09d0d4a921adf8e543"
+      sha256 "d6722eec3bdcd50dc606b81fd9de0483fd00478015747e1754c5929cd3a9b1e1"
       url "https://github.com/basmanjacks/uaanime/releases/download/v#{version}/uaanime_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "09d56ae2f40d934122142765ffd7726d82cb07c47064bc80a8e613a465abb550"
+      sha256 "11ab980a2eafbd9037b3032034405799e90351af09c365831176129e266d70e0"
       url "https://github.com/basmanjacks/uaanime/releases/download/v#{version}/uaanime_linux_amd64.tar.gz"
     end
   end
@@ -45,7 +45,7 @@ cask "uaanime" do
 
   zap :not_required
 
-  caveats <<~EOS
+  caveats <<~'EOS'
     Для відтворення потрібен VLC або mpv.
     macOS: brew install --cask vlc (або brew install mpv)
     Linux: постав VLC чи mpv пакетним менеджером системи.
